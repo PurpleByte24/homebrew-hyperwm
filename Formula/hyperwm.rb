@@ -1,8 +1,8 @@
 class Hyperwm < Formula
   desc "Keyboard-driven tiling window manager for macOS"
   homepage "https://github.com/PurpleByte24/hyperwm"
-  url "https://github.com/PurpleByte24/hyperwm/releases/download/v0.2.2/hyperwm-0.2.2-macos-universal.tar.gz"
-  sha256 "5cb8f4ed248b48064d0ee2ba4e7c19c406f0b4eec46352f4d6f2d9fc1e181da8"
+  url "https://github.com/PurpleByte24/hyperwm/releases/download/v0.3.0/hyperwm-0.3.0-macos-universal.tar.gz"
+  sha256 "6f02af06d2379f3a5b6fc3388cb8ad642eba4dfd1dfca95e83dab0f616912826"
   license "MIT"
 
   def install
